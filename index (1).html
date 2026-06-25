@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TechFix Solutions – Ihr IT-Dienstleister für Reparatur und Wartung von Computern, Smartphones und elektronischen Geräten. Auch Schulungen für Senioren. Wien & Umgebung." />
+  <meta name="keywords" content="IT Reparatur, Computer Reparatur, Smartphone Reparatur, IT Schulung Senioren, TechFix Solutions, Wien" />
+  <meta name="author" content="TechFix Solutions" />
+  <meta property="og:title" content="TechFix Solutions – Wir bringen Technik wieder zum Laufen" />
+  <meta property="og:description" content="IT-Dienstleister für Reparatur, Wartung und Schulungen in Wien & Umgebung." />
+  <meta property="og:type" content="website" />
+  <title>TechFix Solutions – Wir bringen Technik wieder zum Laufen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#start" class="logo-link">
+      <svg class="logo-svg" viewBox="0 0 160 44" xmlns="http://www.w3.org/2000/svg" aria-label="TechFix Solutions Logo">
+        <!-- Circuit board plug icon -->
+        <rect x="2" y="10" width="28" height="24" rx="3" fill="#2E86AB" />
+        <rect x="8" y="6" width="5" height="6" rx="1" fill="#FFFFFF" />
+        <rect x="17" y="6" width="5" height="6" rx="1" fill="#FFFFFF" />
+        <rect x="8" y="28" width="5" height="6" rx="1" fill="#FFFFFF" />
+        <rect x="17" y="28" width="5" height="6" rx="1" fill="#FFFFFF" />
+        <!-- Circuit lines inside -->
+        <line x1="8" y1="18" x2="24" y2="18" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+        <line x1="8" y1="22" x2="20" y2="22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="24" cy="22" r="2" fill="#FFFFFF"/>
+        <!-- Text -->
+        <text x="36" y="26" font-family="Rajdhani, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">TECH<tspan fill="#2E86AB">FIX</tspan></text>
+        <text x="36" y="37" font-family="Inter, sans-serif" font-weight="300" font-size="9" fill="#8AAECC" letter-spacing="2">SOLUTIONS</text>
+      </svg>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#start" class="nav-link">Start</a>
+      <a href="#leistungen" class="nav-link">Leistungen</a>
+      <a href="#referenzen" class="nav-link">Referenzen</a>
+      <a href="#team" class="nav-link">Unser Team</a>
+      <a href="#kontakt" class="nav-link">Kontakt</a>
+      <a href="#bewerbung" class="nav-link nav-cta">Bewerben</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO / START ===== -->
+<section class="hero" id="start">
+  <canvas id="circuitCanvas"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">IT-Dienstleister · Wien & Umgebung</div>
+    <h1 class="hero-title">Wir bringen Technik<br/><span class="accent">wieder zum Laufen.</span></h1>
+    <p class="hero-sub">Reparatur, Wartung und Schulungen für Ihre elektronischen Geräte –<br/>professionell, schnell und vertrauenswürdig.</p>
+    <div class="hero-actions">
+      <a href="#leistungen" class="btn btn-primary">Unsere Leistungen</a>
+      <a href="#kontakt" class="btn btn-outline">Kontakt aufnehmen</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">2.400+</span><span class="stat-label">Geräte repariert</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Kundenzufriedenheit</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">12 J.</span><span class="stat-label">Erfahrung</span></div>
+    </div>
+  </div>
+  <div class="hero-image-side">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&q=80" alt="Techniker bei der Arbeit" loading="eager" />
+    <div class="hero-image-overlay"></div>
+  </div>
+  <div class="scroll-hint">
+    <span>Mehr entdecken</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT / ÜBER UNS ===== -->
+<section class="about" id="ueber-uns">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500&q=80" alt="TechFix Team bei der Arbeit" class="about-img-main reveal" loading="lazy"/>
+        <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=300&q=80" alt="Smartphone Reparatur" class="about-img-secondary reveal" loading="lazy"/>
+      </div>
+      <div class="about-text reveal">
+        <div class="section-eyebrow">Über TechFix Solutions</div>
+        <h2>Technik mit Herz und Fachverstand</h2>
+        <p>Seit über einem Jahrzehnt sind wir Ihr vertrauensvoller Partner rund um Reparatur und Wartung elektronischer Geräte. Was als kleines Repair-Café begann, ist heute ein professioneller IT-Dienstleister mit einem eingespielten Team aus zertifizierten Technikern.</p>
+        <p>Unser besonderes Anliegen: Wir erklären, was wir tun – verständlich, geduldig und ohne Fachchinesisch. Deshalb bieten wir auch Schulungen speziell für Seniorinnen und Senioren an, die den digitalen Alltag sicher meistern möchten.</p>
+        <ul class="about-highlights">
+          <li><span class="check-icon">✓</span> Zertifizierte Techniker mit langjähriger Erfahrung</li>
+          <li><span class="check-icon">✓</span> Transparente Kostenvoranschläge – keine versteckten Gebühren</li>
+          <li><span class="check-icon">✓</span> Schnelle Abwicklung: meist innerhalb von 24–48 Stunden</li>
+          <li><span class="check-icon">✓</span> Datenschutz und Vertraulichkeit garantiert</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LEISTUNGEN ===== -->
+<section class="leistungen" id="leistungen">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Was wir anbieten</div>
+      <h2>Unsere Leistungen</h2>
+      <p class="section-intro">Von der schnellen Reparatur bis zur geduldigen Schulung – wir haben das Richtige für Sie.</p>
+    </div>
+    <div class="leistungen-grid">
+      <div class="leistung-card reveal">
+        <div class="leistung-icon">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="8" width="40" height="28" rx="3" fill="none" stroke="#2E86AB" stroke-width="2.5"/><rect x="14" y="38" width="20" height="4" rx="1" fill="#2E86AB"/><line x1="4" y1="30" x2="44" y2="30" stroke="#2E86AB" stroke-width="2"/><circle cx="24" cy="20" r="6" fill="none" stroke="#2E86AB" stroke-width="2"/><line x1="28" y1="24" x2="34" y2="30" stroke="#2E86AB" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Computer & Laptop Reparatur</h3>
+        <p>Bildschirmtausch, Datenverlust, Virenbefall, langsames System – wir diagnostizieren und reparieren schnell und zuverlässig.</p>
+        <a href="#kontakt" class="leistung-more">Anfrage stellen →</a>
+      </div>
+      <div class="leistung-card reveal">
+        <div class="leistung-icon">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect x="13" y="3" width="22" height="42" rx="4" fill="none" stroke="#2E86AB" stroke-width="2.5"/><circle cx="24" cy="38" r="2.5" fill="#2E86AB"/><line x1="19" y1="8" x2="29" y2="8" stroke="#2E86AB" stroke-width="2" stroke-linecap="round"/><line x1="17" y1="20" x2="31" y2="20" stroke="#2E86AB" stroke-width="1.5" stroke-linecap="round"/><line x1="17" y1="25" x2="31" y2="25" stroke="#2E86AB" stroke-width="1.5" stroke-linecap="round"/><line x1="17" y1="30" x2="26" y2="30" stroke="#2E86AB" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Smartphone & Tablet Reparatur</h3>
+        <p>Gebrochener Bildschirm, defekter Akku oder Wasserschaden – wir reparieren alle gängigen Marken mit Originalersatzteilen.</p>
+        <a href="#kontakt" class="leistung-more">Anfrage stellen →</a>
+      </div>
+      <div class="leistung-card reveal">
+        <div class="leistung-icon">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="18" fill="none" stroke="#2E86AB" stroke-width="2.5"/><path d="M16 24 L22 30 L32 18" stroke="#2E86AB" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 16 Q4 4 16 4" stroke="#2E86AB" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/><path d="M40 32 Q44 44 32 44" stroke="#2E86AB" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/></svg>
+        </div>
+        <h3>Wartung & Präventivpflege</h3>
+        <p>Regelmäßige System-Checks, Software-Updates und Reinigung verlängern die Lebensdauer Ihrer Geräte erheblich.</p>
+        <a href="#kontakt" class="leistung-more">Anfrage stellen →</a>
+      </div>
+      <div class="leistung-card reveal">
+        <div class="leistung-icon">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M6 36 L6 14 Q6 10 10 10 L38 10 Q42 10 42 14 L42 36 Q42 40 38 40 L10 40 Q6 40 6 36Z" fill="none" stroke="#2E86AB" stroke-width="2.5"/><line x1="6" y1="18" x2="42" y2="18" stroke="#2E86AB" stroke-width="2"/><circle cx="16" cy="28" r="4" fill="none" stroke="#2E86AB" stroke-width="2"/><line x1="26" y1="26" x2="36" y2="26" stroke="#2E86AB" stroke-width="2" stroke-linecap="round"/><line x1="26" y1="31" x2="33" y2="31" stroke="#2E86AB" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Senioren-Schulungen</h3>
+        <p>Geduldig und verständlich: Wir zeigen älteren Menschen, wie man Smartphone, Tablet und PC sicher und selbstbewusst nutzt.</p>
+        <a href="#kontakt" class="leistung-more">Anfrage stellen →</a>
+      </div>
+      <div class="leistung-card reveal">
+        <div class="leistung-icon">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="22" width="36" height="22" rx="3" fill="none" stroke="#2E86AB" stroke-width="2.5"/><path d="M14 22 L14 14 Q14 6 24 6 Q34 6 34 14 L34 22" fill="none" stroke="#2E86AB" stroke-width="2.5"/><circle cx="24" cy="33" r="4" fill="#2E86AB"/><line x1="24" y1="33" x2="24" y2="38" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Datensicherung & -wiederherstellung</h3>
+        <p>Verloren geglaubte Fotos, Dokumente oder Kontakte – unsere Spezialisten holen Ihre Daten zurück, sicher und diskret.</p>
+        <a href="#kontakt" class="leistung-more">Anfrage stellen →</a>
+      </div>
+      <div class="leistung-card reveal">
+        <div class="leistung-icon">
+          <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="10" width="26" height="20" rx="3" fill="none" stroke="#2E86AB" stroke-width="2.5"/><rect x="10" y="32" width="14" height="3" rx="1" fill="#2E86AB"/><line x1="4" y1="24" x2="30" y2="24" stroke="#2E86AB" stroke-width="1.5"/><rect x="32" y="16" width="12" height="18" rx="2" fill="none" stroke="#2E86AB" stroke-width="2"/><circle cx="38" cy="30" r="1.5" fill="#2E86AB"/><line x1="34" y1="21" x2="42" y2="21" stroke="#2E86AB" stroke-width="1.5"/><line x1="17" y1="10" x2="17" y2="16" stroke="#2E86AB" stroke-width="2" stroke-dasharray="2 2"/></svg>
+        </div>
+        <h3>Netzwerk & Smart-Home Setup</h3>
+        <p>WLAN-Optimierung, Router-Konfiguration und Smart-Home-Installation – wir bringen Ihr Zuhause in die digitale Zukunft.</p>
+        <a href="#kontakt" class="leistung-more">Anfrage stellen →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REFERENZEN ===== -->
+<section class="referenzen" id="referenzen">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Erfolgsprojekte</div>
+      <h2>Referenzen</h2>
+      <p class="section-intro">Einige unserer erfolgreich abgeschlossenen Projekte für Privatkunden und Unternehmen.</p>
+    </div>
+
+    <!-- Slideshow -->
+    <div class="slideshow-wrapper reveal">
+      <div class="slideshow" id="slideshow">
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=900&q=80" alt="Server-Migration Projekt" loading="lazy"/>
+          <div class="slide-caption">
+            <div class="slide-tag">Unternehmenskunde</div>
+            <h3>Server-Migration für Architekturbüro Huber</h3>
+            <p>Vollständige Migration eines lokalen Servers in die Cloud – ohne Ausfallzeit und mit vollständiger Datensicherung. Einsparung von 40 % der IT-Kosten.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&q=80" alt="Smartphone-Flottenreparatur" loading="lazy"/>
+          <div class="slide-caption">
+            <div class="slide-tag">Flottenreparatur</div>
+            <h3>Smartphone-Flotte für Pflegeheim Sonnengarten</h3>
+            <p>Reparatur und Neueinrichtung von 35 Tablets und Smartphones für Bewohner und Personal – inklusive Datenschutz-Schulung für das Pflegeteam.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&q=80" alt="Senioren-Schulungsprojekt" loading="lazy"/>
+          <div class="slide-caption">
+            <div class="slide-tag">Schulungsprojekt</div>
+            <h3>Digital-Kurs für Seniorenzentrum Vösendorf</h3>
+            <p>Achtwöchiger Kurs mit 24 Teilnehmenden: von der ersten E-Mail bis zum Videoanruf mit den Enkeln. Abschlussquote: 100 %.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&q=80" alt="Netzwerk-Ausbau Büro" loading="lazy"/>
+          <div class="slide-caption">
+            <div class="slide-tag">Netzwerk</div>
+            <h3>WLAN-Komplettsanierung für Kanzlei Steinfeld</h3>
+            <p>Planung und Installation eines ausfallsicheren Mesh-WLAN-Netzwerks für drei Stockwerke. Verbindungsabbrüche seither: null.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?w=900&q=80" alt="Datenrettung" loading="lazy"/>
+          <div class="slide-caption">
+            <div class="slide-tag">Datenrettung</div>
+            <h3>Datenrettung nach Festplattenausfall – Familie Kerschbaumer</h3>
+            <p>10 Jahre Familienfotos und wichtige Dokumente erfolgreich von einer defekten Festplatte gerettet. Erfolgsquote bei Datenrettung: 94 %.</p>
+          </div>
+        </div>
+      </div>
+      <div class="slideshow-controls">
+        <button class="slide-btn prev" id="slidePrev" aria-label="Vorheriges Projekt">&#8592;</button>
+        <div class="slide-dots" id="slideDots"></div>
+        <button class="slide-btn next" id="slideNext" aria-label="Nächstes Projekt">&#8594;</button>
+      </div>
+    </div>
+
+    <!-- Galerie -->
+    <div class="gallery reveal">
+      <div class="gallery-header">
+        <h3>Impressionen aus unserem Alltag</h3>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-full="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=400&q=70" alt="Reparatur-Werkstatt" loading="lazy"/>
+          <div class="gallery-overlay"><span>+</span></div>
+        </div>
+        <div class="gallery-item" data-full="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400&q=70" alt="Techniker bei der Arbeit" loading="lazy"/>
+          <div class="gallery-overlay"><span>+</span></div>
+        </div>
+        <div class="gallery-item" data-full="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?w=400&q=70" alt="Schulung am Laptop" loading="lazy"/>
+          <div class="gallery-overlay"><span>+</span></div>
+        </div>
+        <div class="gallery-item" data-full="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&q=70" alt="Netzwerk-Hardware" loading="lazy"/>
+          <div class="gallery-overlay"><span>+</span></div>
+        </div>
+        <div class="gallery-item" data-full="https://images.unsplash.com/photo-1604904612715-47bf9d9bc670?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1604904612715-47bf9d9bc670?w=400&q=70" alt="Smartphone Reparatur" loading="lazy"/>
+          <div class="gallery-overlay"><span>+</span></div>
+        </div>
+        <div class="gallery-item" data-full="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=1200&q=90">
+          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=400&q=70" alt="Beratungsgespräch" loading="lazy"/>
+          <div class="gallery-overlay"><span>+</span></div>
+        </div>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">&#x2715;</button>
+      <img src="" alt="Galerie-Vollbild" id="lightboxImg"/>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Häufige Fragen</div>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-question">Wie lange dauert eine typische Reparatur?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer"><p>Die meisten Standardreparaturen (Displaytausch, Akku, Software) erledigen wir innerhalb von 24–48 Stunden. Bei aufwändigeren Arbeiten oder besonderen Ersatzteilen informieren wir Sie im Voraus über die geschätzte Dauer.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Was kostet ein Kostenvoranschlag?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer"><p>Die Diagnose und der Kostenvoranschlag sind bei uns kostenlos und unverbindlich. Sie entscheiden, ob Sie die Reparatur durchführen lassen möchten – erst dann fallen Kosten an.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Verliere ich meine Daten bei einer Reparatur?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer"><p>Wir achten bei jeder Reparatur sorgfältig auf den Erhalt Ihrer Daten. Wo möglich, fertigen wir vorab eine Datensicherung an. Bei riskanten Eingriffen klären wir Sie vorab auf und holen Ihre Zustimmung ein.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Bietet ihr auch Hausbesuche an?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer"><p>Ja – gerade für unsere Senioren-Schulungen und Netzwerk-Installationen kommen wir gerne direkt zu Ihnen. Hausbesuche sind im Raum Wien und Niederösterreich möglich. Einfach anfragen!</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Welche Garantie gibt es auf Reparaturen?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer"><p>Alle Reparaturen sind mit 6 Monaten Garantie auf Teile und Arbeit abgesichert. Bei Problemen melden Sie sich einfach – wir kümmern uns.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section class="team" id="team">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Die Menschen hinter TechFix</div>
+      <h2>Unser Team</h2>
+      <p class="section-intro">Erfahren, engagiert und immer für Sie da.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80" alt="Markus Steiner – Gründer & Cheftechniker" loading="lazy"/>
+        </div>
+        <div class="team-info">
+          <h3>Markus Steiner</h3>
+          <div class="team-role">Gründer & Cheftechniker</div>
+          <p>15 Jahre IT-Erfahrung, zertifizierter Apple & Microsoft Techniker. Liebt komplexe Herausforderungen genauso wie einfache Lösungen.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80" alt="Anna Bauer – Senioren-Trainerin" loading="lazy"/>
+        </div>
+        <div class="team-info">
+          <h3>Anna Bauer</h3>
+          <div class="team-role">Senioren-Trainerin & Kundenbetreuung</div>
+          <p>Pädagogin mit IT-Background. Ihre Schulungen sind bekannt für Geduld, Humor und den Moment, wenn das Licht aufgeht.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80" alt="David Kern – Mobile Spezialist" loading="lazy"/>
+        </div>
+        <div class="team-info">
+          <h3>David Kern</h3>
+          <div class="team-role">Mobile-Device Spezialist</div>
+          <p>Wenn ein Smartphone aussieht wie es nicht mehr zu retten ist – David findet einen Weg. Experte für Mikrolöten und Wasserschäden.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-img-wrap">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80" alt="Sophie Nowak – Netzwerk & Cloud" loading="lazy"/>
+        </div>
+        <div class="team-info">
+          <h3>Sophie Nowak</h3>
+          <div class="team-role">Netzwerk & Cloud Spezialistin</div>
+          <p>Denkt in Infrastrukturen, plant in Ausfallzeiten von null. Zuständig für alle Netzwerk-, WLAN- und Server-Projekte.</p>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOCIAL MEDIA ===== -->
+<section class="social-section">
+  <div class="container">
+    <div class="social-wrapper reveal">
+      <div class="social-text">
+        <h3>Folgen Sie uns auf Social Media</h3>
+        <p>Tipps, Tricks, Einblicke in unseren Werkstattalltag und aktuelle Angebote.</p>
+      </div>
+      <div class="social-buttons">
+        <a href="https://www.facebook.com/techfixsolutions" target="_blank" rel="noopener noreferrer" class="social-btn facebook" aria-label="TechFix auf Facebook">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" fill="currentColor"/></svg>
+          Facebook
+        </a>
+        <a href="https://www.instagram.com/techfixsolutions" target="_blank" rel="noopener noreferrer" class="social-btn instagram" aria-label="TechFix auf Instagram">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+          Instagram
+        </a>
+        <a href="https://www.linkedin.com/company/techfixsolutions" target="_blank" rel="noopener noreferrer" class="social-btn linkedin" aria-label="TechFix auf LinkedIn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" fill="currentColor"/><circle cx="4" cy="4" r="2" fill="currentColor"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://www.youtube.com/@techfixsolutions" target="_blank" rel="noopener noreferrer" class="social-btn youtube" aria-label="TechFix auf YouTube">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z" fill="currentColor"/><polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#0A1628"/></svg>
+          YouTube
+        </a>
+        <a href="https://www.tiktok.com/@techfixsolutions" target="_blank" rel="noopener noreferrer" class="social-btn tiktok" aria-label="TechFix auf TikTok">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.17 8.17 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z" fill="currentColor"/></svg>
+          TikTok
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KONTAKT ===== -->
+<section class="kontakt" id="kontakt">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Wir sind für Sie da</div>
+      <h2>Kontakt</h2>
+    </div>
+    <div class="kontakt-grid">
+      <div class="kontakt-info reveal">
+        <div class="kontakt-detail">
+          <div class="kontakt-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" fill="none" stroke="#2E86AB" stroke-width="2"/><circle cx="12" cy="10" r="3" fill="none" stroke="#2E86AB" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <strong>Adresse</strong>
+            <p>Wiener Straße 42<br/>2334 Vösendorf<br/>Niederösterreich</p>
+          </div>
+        </div>
+        <div class="kontakt-detail">
+          <div class="kontakt-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.64a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.04z" fill="none" stroke="#2E86AB" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <strong>Telefon</strong>
+            <p><a href="tel:+436609292234">+43 0660 9292234</a></p>
+          </div>
+        </div>
+        <div class="kontakt-detail">
+          <div class="kontakt-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" fill="none" stroke="#2E86AB" stroke-width="2"/><polyline points="22,6 12,13 2,6" fill="none" stroke="#2E86AB" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <strong>E-Mail</strong>
+            <p><a href="mailto:office@techfix-solutions.at">office@techfix-solutions.at</a></p>
+          </div>
+        </div>
+        <div class="kontakt-detail">
+          <div class="kontakt-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" fill="none" stroke="#2E86AB" stroke-width="2"/><polyline points="12,6 12,12 16,14" fill="none" stroke="#2E86AB" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <strong>Öffnungszeiten</strong>
+            <p>Mo–Fr: 08:00–18:00 Uhr<br/>Sa: 09:00–13:00 Uhr</p>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2663.2!2d16.3369!3d48.1149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d96e9bc1b3a0d%3A0x1!2sVösendorf!5e0!3m2!1sde!2sat!4v1700000000000!5m2!1sde!2sat"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="TechFix Solutions Standort"
+            aria-label="Google Maps Karte – TechFix Solutions, Vösendorf">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Kontaktformular -->
+      <div class="kontakt-form reveal">
+        <h3>Schreiben Sie uns</h3>
+        <div id="formSuccess" class="form-success" hidden>
+          <span>✓</span> Ihre Nachricht wurde gesendet! Wir melden uns innerhalb von 24 Stunden.
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Vorname *</label>
+              <input type="text" id="fname" name="fname" placeholder="Max" required />
+              <span class="form-error" id="fnameErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="lname">Nachname *</label>
+              <input type="text" id="lname" name="lname" placeholder="Mustermann" required />
+              <span class="form-error" id="lnameErr"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">E-Mail-Adresse *</label>
+            <input type="email" id="email" name="email" placeholder="max@example.at" required />
+            <span class="form-error" id="emailErr"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefon (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="+43 ..." />
+          </div>
+          <div class="form-group">
+            <label for="service">Anliegen</label>
+            <select id="service" name="service">
+              <option value="">– bitte wählen –</option>
+              <option>Computer / Laptop Reparatur</option>
+              <option>Smartphone / Tablet Reparatur</option>
+              <option>Wartung & Präventivpflege</option>
+              <option>Senioren-Schulung</option>
+              <option>Datensicherung / -wiederherstellung</option>
+              <option>Netzwerk / Smart-Home</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Nachricht *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Beschreiben Sie kurz Ihr Anliegen …" required></textarea>
+            <span class="form-error" id="messageErr"></span>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="privacy" name="privacy" required />
+            <label for="privacy">Ich stimme der <a href="#">Datenschutzerklärung</a> zu. *</label>
+            <span class="form-error" id="privacyErr"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Nachricht senden</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MITARBEITERBEWERBUNG ===== -->
+<section class="bewerbung" id="bewerbung">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-eyebrow">Werden Sie Teil des Teams</div>
+      <h2>Mitarbeiterbewerbung</h2>
+      <p class="section-intro">Wir wachsen und suchen Menschen, die Technik lieben und Menschen helfen wollen.</p>
+    </div>
+    <div class="bewerbung-grid">
+      <div class="offene-stellen reveal">
+        <h3>Offene Stellen</h3>
+        <div class="stelle-card">
+          <div class="stelle-badge">Vollzeit</div>
+          <h4>IT-Techniker / Reparatur-Spezialist (m/w/d)</h4>
+          <p>Erfahrung mit Hard- und Softwarereparaturen, Teamfähigkeit, Führerschein B von Vorteil.</p>
+          <span class="stelle-ort">📍 Vösendorf</span>
+        </div>
+        <div class="stelle-card">
+          <div class="stelle-badge">Teilzeit</div>
+          <h4>Senioren-Trainer / Digital Coach (m/w/d)</h4>
+          <p>Pädagogisches Geschick, Geduld und Freude am Umgang mit älteren Menschen.</p>
+          <span class="stelle-ort">📍 Wien & Umgebung</span>
+        </div>
+        <div class="stelle-card">
+          <div class="stelle-badge">Lehre</div>
+          <h4>Lehrling IT-Technik (m/w/d)</h4>
+          <p>Starte deine Karriere mit uns! Wir bilden aus und fördern Talente von Anfang an.</p>
+          <span class="stelle-ort">📍 Vösendorf</span>
+        </div>
+      </div>
+      <div class="bewerbung-form reveal">
+        <h3>Jetzt bewerben</h3>
+        <div id="bewerbungSuccess" class="form-success" hidden>
+          <span>✓</span> Bewerbung eingegangen! Wir freuen uns und melden uns in Kürze.
+        </div>
+        <form id="bewerbungForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bVorname">Vorname *</label>
+              <input type="text" id="bVorname" required placeholder="Max" />
+            </div>
+            <div class="form-group">
+              <label for="bNachname">Nachname *</label>
+              <input type="text" id="bNachname" required placeholder="Mustermann" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bEmail">E-Mail *</label>
+            <input type="email" id="bEmail" required placeholder="max@example.at" />
+          </div>
+          <div class="form-group">
+            <label for="bStelle">Bewerbung für</label>
+            <select id="bStelle">
+              <option value="">– bitte wählen –</option>
+              <option>IT-Techniker / Reparatur-Spezialist</option>
+              <option>Senioren-Trainer / Digital Coach</option>
+              <option>Lehrling IT-Technik</option>
+              <option>Initiativbewerbung</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bNachricht">Motivationsschreiben *</label>
+            <textarea id="bNachricht" rows="5" required placeholder="Warum möchten Sie bei TechFix arbeiten? Was bringen Sie mit?"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="bDatei">Lebenslauf / Unterlagen (PDF, max. 5 MB)</label>
+            <div class="file-upload-wrap">
+              <input type="file" id="bDatei" accept=".pdf,.doc,.docx" />
+              <label for="bDatei" class="file-upload-label">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="20"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Datei auswählen
+              </label>
+              <span id="fileNameDisplay">Keine Datei gewählt</span>
+            </div>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="bPrivacy" required />
+            <label for="bPrivacy">Ich stimme der <a href="#">Datenschutzerklärung</a> zu. *</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Bewerbung absenden</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <svg class="logo-svg" viewBox="0 0 160 44" xmlns="http://www.w3.org/2000/svg" aria-label="TechFix Solutions">
+          <rect x="2" y="10" width="28" height="24" rx="3" fill="#2E86AB"/>
+          <rect x="8" y="6" width="5" height="6" rx="1" fill="#FFFFFF"/>
+          <rect x="17" y="6" width="5" height="6" rx="1" fill="#FFFFFF"/>
+          <rect x="8" y="28" width="5" height="6" rx="1" fill="#FFFFFF"/>
+          <rect x="17" y="28" width="5" height="6" rx="1" fill="#FFFFFF"/>
+          <line x1="8" y1="18" x2="24" y2="18" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          <line x1="8" y1="22" x2="20" y2="22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="24" cy="22" r="2" fill="#FFFFFF"/>
+          <text x="36" y="26" font-family="Rajdhani, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">TECH<tspan fill="#2E86AB">FIX</tspan></text>
+          <text x="36" y="37" font-family="Inter, sans-serif" font-weight="300" font-size="9" fill="#8AAECC" letter-spacing="2">SOLUTIONS</text>
+        </svg>
+        <p>Wir bringen Technik wieder zum Laufen.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#start">Start</a></li>
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#referenzen">Referenzen</a></li>
+          <li><a href="#team">Unser Team</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="#bewerbung">Bewerben</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Leistungen</h4>
+        <ul>
+          <li><a href="#leistungen">Computer Reparatur</a></li>
+          <li><a href="#leistungen">Smartphone Reparatur</a></li>
+          <li><a href="#leistungen">Senioren-Schulungen</a></li>
+          <li><a href="#leistungen">Datensicherung</a></li>
+          <li><a href="#leistungen">Netzwerk & WLAN</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul>
+          <li>Wiener Straße 42, 2334 Vösendorf</li>
+          <li><a href="tel:+436609292234">+43 0660 9292234</a></li>
+          <li><a href="mailto:office@techfix-solutions.at">office@techfix-solutions.at</a></li>
+        </ul>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/techfixsolutions" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="footer-social-link footer-fb">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="14" height="14"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.instagram.com/techfixsolutions" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="footer-social-link footer-ig">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="14" height="14"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/techfixsolutions" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="footer-social-link footer-li">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="14" height="14"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" fill="currentColor"/><circle cx="4" cy="4" r="2" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@techfixsolutions" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="footer-social-link footer-yt">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="14" height="14"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z" fill="currentColor"/><polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#080F1C"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@techfixsolutions" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="footer-social-link footer-tt">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="14" height="14"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.17 8.17 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 TechFix Solutions GmbH · <a href="#">Impressum</a> · <a href="#">Datenschutz</a> · <a href="#">AGB</a></p>
+    </div>
+  </div>
+</footer>
+
+<a href="#start" class="back-to-top" id="backToTop" aria-label="Zurück nach oben">↑</a>
+
+<script src="script.js"></script>
+</body>
+</html>
